@@ -35,7 +35,7 @@ A snapshot dated 2026-Q3 that scores well-known evaluation claims (proprietary a
 6. **Threshold direction stated** — `>= 0.95`, not "around 95%"
 7. **Sample size given** — N for the eval run
 8. **Seed published** — RNG state when applicable
-9. **Pre-registration date** — timestamp showing the threshold was set before the run
+9. **Pre-registration date** — an independent timestamp showing the threshold existed by a stated time, which a reader can compare with the run date
 
 ## Disagree with a score?
 
